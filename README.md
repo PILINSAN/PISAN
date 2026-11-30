@@ -1,6 +1,16 @@
 <div align="center">
 
 <a href="https://github.com/PILINSAN">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
+    <img src="assets/banner-light.v9.svg" width="960" alt="Banner de perfil de Santiago Palacio">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://github.com/PILINSAN">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=25&amp;duration=2600&amp;pause=900&amp;color=00E5FF&amp;background=000000&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=56&amp;lines=Santiago+Palacio+%E2%80%94+Software+Developer%3BFull-Stack+Web+%26+API+Engineering%3BPython+%E2%80%A2+Java+%E2%80%A2+JavaScript+%E2%80%A2+React%3BBuilt+from+Colombia+%7C+%40PILINSAN" alt="Banner animado de Santiago Palacio">
 </a>
 
@@ -13,8 +23,32 @@
 <br>
 
 <div align="center">
-  <img width="440" height="270" alt="Anime User Interface" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
-  <img width="440" height="270" alt="Terminal" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
+
+<table border="1" cellpadding="12" bgcolor="#000000" width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="left"><code>VISUAL.01 — UI.PREVIEW</code></th>
+      <th width="50%" align="left"><code>VISUAL.02 — TERMINAL.PREVIEW</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="middle" align="center" bgcolor="#000000">
+        <img width="410" height="255" alt="Anime User Interface" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
+      </td>
+      <td width="50%" valign="middle" align="center" bgcolor="#000000">
+        <img width="410" height="255" alt="Terminal" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
+      </td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td bgcolor="#000000"><code>interface: active &nbsp;·&nbsp; @PILINSAN</code></td>
+      <td bgcolor="#000000"><code>shell: ready &nbsp;·&nbsp; mode: dark</code></td>
+    </tr>
+  </tfoot>
+</table>
+
 </div>
 
 ---
