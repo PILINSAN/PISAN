@@ -20,7 +20,9 @@
 
 </div>
 
-<br>
+---
+
+<h2><code>$ mis_proyectos</code></h2>
 
 <div align="center">
 
@@ -34,7 +36,7 @@
   <tbody>
     <tr>
       <td width="42%" valign="middle" align="center" bgcolor="#000000">
-        <img width="330" alt="Interfaz visual" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
+        <img width="330" alt="Interfaz visual LUMINA" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
       </td>
       <td width="58%" valign="top" align="left" bgcolor="#000000">
         <code>proyecto:</code><br>
@@ -42,7 +44,8 @@
         <code>&nbsp;&nbsp;flujo: Catálogo Shopify + pedidos contraentrega por WhatsApp</code><br>
         <code>&nbsp;&nbsp;stack: TanStack Start · Nitro · React · TypeScript · Tailwind</code><br>
         <code>&nbsp;&nbsp;despliegue: Cloudflare Workers</code><br>
-        <code>&nbsp;&nbsp;web_en_vivo: pilinsan-lumina-web-v1.lumina-colombia.workers.dev</code>
+        <code>&nbsp;&nbsp;web_en_vivo: <a href="https://pilinsan-lumina-web-v1.lumina-colombia.workers.dev">pilinsan-lumina-web-v1.lumina-colombia.workers.dev</a></code><br>
+        <code>&nbsp;&nbsp;repositorio: <a href="https://github.com/PILINSAN/lumina-web-v1">github.com/PILINSAN/lumina-web-v1</a></code>
       </td>
     </tr>
   </tbody>
@@ -55,9 +58,7 @@
 
 </div>
 
----
-
-<h2><code>$ quien_soy</code></h2>
+<br>
 
 <div align="center">
 
@@ -65,27 +66,27 @@
   <thead>
     <tr>
       <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
-      <th width="58%" align="left"><code>PILINSAN:~$ vim perfil.yaml</code></th>
+      <th width="58%" align="left"><code>PILINSAN:~$ vim elite-games.yaml</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td width="42%" valign="middle" align="center" bgcolor="#000000">
-        <img src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" width="320" alt="Terminal visual">
+        <img src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" width="320" alt="Terminal visual ELITE GAMES">
       </td>
       <td width="58%" valign="top" align="left" bgcolor="#000000">
-        <code>perfil:</code><br>
-        <code>&nbsp;&nbsp;desarrollador: Santiago Palacio Pertuz</code><br>
-        <code>&nbsp;&nbsp;usuario: PILINSAN</code><br>
-        <code>&nbsp;&nbsp;ubicacion: Colombia</code><br>
-        <code>&nbsp;&nbsp;enfoque: Aplicaciones web, APIs y comercio digital</code><br>
-        <code>&nbsp;&nbsp;proyectos_principales: LUMINA · ELITE GAMES</code>
+        <code>proyecto:</code><br>
+        <code>&nbsp;&nbsp;nombre: ELITE GAMES</code><br>
+        <code>&nbsp;&nbsp;funcion: Gestor y catálogo web de videojuegos</code><br>
+        <code>&nbsp;&nbsp;stack: Python · JSX / JavaScript · React</code><br>
+        <code>&nbsp;&nbsp;entorno: venv · uvicorn</code><br>
+        <code>&nbsp;&nbsp;repositorio: <a href="https://github.com/PILINSAN/Elite-Games---Front---End">github.com/PILINSAN/Elite-Games---Front---End</a></code>
       </td>
     </tr>
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; perfil.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: listo</code></td>
+      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; elite-games.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
     </tr>
   </tfoot>
 </table>
@@ -127,38 +128,6 @@
       <td colspan="2" bgcolor="#000000"><code>estado: activo&nbsp;&nbsp;·&nbsp;&nbsp;entorno: produccion</code></td>
     </tr>
   </tfoot>
-</table>
-
-</div>
-
----
-
-<h2><code>$ ls -la ./proyectos</code></h2>
-
-<div align="center">
-
-<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
-  <thead>
-    <tr>
-      <th colspan="2" align="left"><code>PILINSAN:~$ proyectos --destacados</code></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="32%" valign="top" bgcolor="#000000"><code>LUMINA (Storefront v1)</code></td>
-      <td width="68%" valign="top" bgcolor="#000000">
-        Tienda online para Colombia con catálogo de Shopify Storefront API y pedidos contraentrega por WhatsApp. Construida con TanStack Start, Nitro, React, TypeScript y Tailwind CSS, desplegada en Cloudflare Workers.<br>
-        <a href="https://pilinsan-lumina-web-v1.lumina-colombia.workers.dev"><code>Tienda en vivo</code></a> · <a href="https://github.com/PILINSAN/lumina-web-v1"><code>Repositorio LUMINA</code></a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top" bgcolor="#000000"><code>ELITE GAMES</code></td>
-      <td valign="top" bgcolor="#000000">
-        Gestor de catálogo de videojuegos desarrollado con Python y JSX/JS, inicializado con <code>venv</code> y <code>uvicorn</code>.<br>
-        <a href="https://github.com/PILINSAN/Elite-Games---Front---End"><code>Repositorio ELITE GAMES</code></a>
-      </td>
-    </tr>
-  </tbody>
 </table>
 
 </div>
