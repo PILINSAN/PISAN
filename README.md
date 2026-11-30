@@ -24,27 +24,31 @@
 
 <div align="center">
 
-<table border="1" cellpadding="12" bgcolor="#000000" width="100%">
+<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
   <thead>
     <tr>
-      <th width="50%" align="left"><code>VISUAL.01 — UI.PREVIEW</code></th>
-      <th width="50%" align="left"><code>VISUAL.02 — TERMINAL.PREVIEW</code></th>
+      <th width="42%" align="left"><code>VISUAL.PREVIEW</code></th>
+      <th width="58%" align="left"><code>PILINSAN:~$ vim lumina.yaml</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td width="50%" valign="middle" align="center" bgcolor="#000000">
-        <img width="410" height="255" alt="Anime User Interface" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
+      <td width="42%" valign="middle" align="center" bgcolor="#000000">
+        <img width="330" alt="Anime User Interface" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
       </td>
-      <td width="50%" valign="middle" align="center" bgcolor="#000000">
-        <img width="410" height="255" alt="Terminal" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
+      <td width="58%" valign="top" align="left" bgcolor="#000000">
+        <code>project:</code><br>
+        <code>&nbsp;&nbsp;name: LUMINA</code><br>
+        <code>&nbsp;&nbsp;author: Santiago Palacio Pertuz (@PILINSAN)</code><br>
+        <code>&nbsp;&nbsp;origin: Colombia</code><br>
+        <code>&nbsp;&nbsp;focus: Software &amp; Web Architecture</code><br>
+        <code>&nbsp;&nbsp;status: Active development</code>
       </td>
     </tr>
   </tbody>
   <tfoot>
     <tr>
-      <td bgcolor="#000000"><code>interface: active &nbsp;·&nbsp; @PILINSAN</code></td>
-      <td bgcolor="#000000"><code>shell: ready &nbsp;·&nbsp; mode: dark</code></td>
+      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; lumina.yaml &nbsp;&nbsp;·&nbsp;&nbsp; mode: dark &nbsp;&nbsp;·&nbsp;&nbsp; status: ready</code></td>
     </tr>
   </tfoot>
 </table>
@@ -75,7 +79,7 @@
         <code>&nbsp;&nbsp;handle: PILINSAN</code><br>
         <code>&nbsp;&nbsp;origin: Colombia</code><br>
         <code>&nbsp;&nbsp;focus: Full-Stack Web · APIs · E-Commerce</code><br>
-        <code>&nbsp;&nbsp;project: ELITE GAMES</code><br>
+        <code>&nbsp;&nbsp;projects: LUMINA · ELITE GAMES</code><br>
         <code>&nbsp;&nbsp;status: Building scalable products</code>
       </td>
     </tr>
@@ -142,8 +146,12 @@
   </thead>
   <tbody>
     <tr>
-      <td width="35%" valign="top" bgcolor="#000000"><code>ELITE GAMES — Docs</code></td>
-      <td width="65%" valign="top" bgcolor="#000000">Documentación y arquitectura de la plataforma e-commerce de videojuegos.<br><a href="https://github.com/PILINSAN/Elite-Games---Documentacion"><code>github.com/PILINSAN/Elite-Games---Documentacion</code></a></td>
+      <td width="35%" valign="top" bgcolor="#000000"><code>LUMINA</code></td>
+      <td width="65%" valign="top" bgcolor="#000000">Proyecto principal desarrollado por Santiago Palacio (@PILINSAN).</td>
+    </tr>
+    <tr>
+      <td valign="top" bgcolor="#000000"><code>ELITE GAMES — Docs</code></td>
+      <td valign="top" bgcolor="#000000">Documentación y arquitectura de la plataforma e-commerce de videojuegos.<br><a href="https://github.com/PILINSAN/Elite-Games---Documentacion"><code>github.com/PILINSAN/Elite-Games---Documentacion</code></a></td>
     </tr>
     <tr>
       <td valign="top" bgcolor="#000000"><code>ELITE GAMES — Front-End</code></td>
