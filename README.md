@@ -67,12 +67,12 @@
 
 <div align="center">
 
-## `$ cat tech-stack.yaml`
+## `$ cat tech-stack`
 
 <table border="1" cellpadding="14" bgcolor="#17171c">
   <thead>
     <tr>
-      <th colspan="2" align="left"><code>PILINSAN:~$ cat tech-stack.yaml</code></th>
+      <th colspan="2" align="left"><code>PILINSAN:~$ cat tech-stack</code></th>
     </tr>
   </thead>
   <tbody>
