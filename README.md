@@ -35,10 +35,10 @@
   </thead>
   <tbody>
     <tr>
-      <td width="42%" valign="middle" align="center" bgcolor="#000000">
-        <img width="330" alt="Interfaz visual LUMINA" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
+      <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
+        <img width="320" height="200" alt="Interfaz visual LUMINA" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
       </td>
-      <td width="58%" valign="top" align="left" bgcolor="#000000">
+      <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
         <code>proyecto:</code><br>
         <code>&nbsp;&nbsp;nombre: LUMINA (Storefront v1 - Colombia)</code><br>
         <code>&nbsp;&nbsp;flujo: Catálogo Shopify + pedidos contraentrega por WhatsApp</code><br>
@@ -71,10 +71,10 @@
   </thead>
   <tbody>
     <tr>
-      <td width="42%" valign="middle" align="center" bgcolor="#000000">
-        <img src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" width="320" alt="Terminal visual ELITE GAMES">
+      <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
+        <img width="320" height="200" alt="Terminal visual ELITE GAMES" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
       </td>
-      <td width="58%" valign="top" align="left" bgcolor="#000000">
+      <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
         <code>proyecto:</code><br>
         <code>&nbsp;&nbsp;nombre: ELITE GAMES</code><br>
         <code>&nbsp;&nbsp;funcion: Gestor y catálogo web de videojuegos</code><br>
