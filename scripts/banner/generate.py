@@ -37,7 +37,7 @@ LOGO_SUFFIXES = {".png", ".webp"}
 LOGO_ALIASES = {"kube": "kubernetes"}
 PREFERRED_LOGO_ORDER = ("vscode", "kubernetes", "linux")
 
-YAML_ROWS = [
+PROFILE_ROWS = [
     (0, "perfil", ""),
     (1, "nombre", "Santiago Pertuz"),
     (1, "rol", "Estudiante"),
@@ -59,24 +59,24 @@ THEMES = {
         "bg":       "#000000",
         "panel":    "#05070C",
         "panel2":   "#090D16",
-        "line":     "#1E293B",
-        "muted":    "#94A3B8",
-        "text":     "#F8FAFC",
-        "portrait": "#00E5FF",
-        "chrome":   "#38BDF8",
-        "accent":   "#00E5FF",
+        "line":     "#A855F7",
+        "muted":    "#B794F4",
+        "text":     "#E9D5FF",
+        "portrait": "#F472B6",
+        "chrome":   "#A855F7",
+        "accent":   "#A855F7",
         "shadow":   "#000000",
     },
     "light": {
-        "bg":       "#F8FAFC",
-        "panel":    "#FFFFFF",
-        "panel2":   "#F1F5F9",
-        "line":     "#CBD5E1",
-        "muted":    "#64748B",
-        "text":     "#0F172A",
-        "portrait": "#0284C7",
-        "chrome":   "#0369A1",
-        "accent":   "#0284C7",
+        "bg":       "#000000",
+        "panel":    "#040308",
+        "panel2":   "#07050E",
+        "line":     "#A855F7",
+        "muted":    "#B794F4",
+        "text":     "#E9D5FF",
+        "portrait": "#F472B6",
+        "chrome":   "#A855F7",
+        "accent":   "#A855F7",
         "shadow":   "#94A3B8",
     },
 }
@@ -178,10 +178,10 @@ def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
     """Devuelve coordenadas x/y en una grilla de 300x340 a partir de la foto."""
     source = Image.open(SOURCE).convert("RGBA")
     w, h = source.size
-    crop_w = int(w * 0.72)
+    crop_w = int(w * 0.92)
     crop_h = int(crop_w * (340 / 300))
     left = max(0, (w - crop_w) // 2)
-    top = max(0, int(h * 0.04))
+    top = max(0, int(h * 0.02))
     crop = source.crop((left, top, min(w, left + crop_w), min(h, top + crop_h))).resize(
         (300, 340), Image.Resampling.LANCZOS
     )
@@ -333,7 +333,7 @@ def render_svg(
         '<circle cx="80" cy="38" r="6" fill="#28C840"/>',
         f'<text x="590" y="43" text-anchor="middle" fill="{t["muted"]}" '
         'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" '
-        'letter-spacing=".4">vim perfil.yml</text>',
+        'letter-spacing=".4">vim perfil</text>',
         f'<rect x="35" y="88" width="418" height="472" rx="6" fill="{t["panel2"]}" '
         f'stroke="{t["line"]}"/>',
         f'<path d="M35 124H453" stroke="{t["line"]}"/>',
@@ -429,7 +429,7 @@ def render_svg(
             'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" '
             'font-weight="700" letter-spacing=".5">perfil.yml</text>',
             f'<text x="580" y="111" fill="{t["muted"]}" '
-            'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">[YAML]</text>',
+            'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11"></text>',
             f'<rect x="996" y="94" width="132" height="24" rx="12" fill="{t["chrome"]}" opacity=".16" '
             f'stroke="{t["chrome"]}"/>',
             f'<text x="1062" y="111" text-anchor="middle" fill="{t["chrome"]}" '
@@ -439,7 +439,7 @@ def render_svg(
     )
 
     row_y = 148.0
-    for idx, (indent, key, value) in enumerate(YAML_ROWS, 1):
+    for idx, (indent, key, value) in enumerate(PROFILE_ROWS, 1):
         line_num = f"{idx:2d}"
         if indent == 0:
             content = f'<tspan fill="{t["chrome"]}" font-weight="700">{html.escape(key)}:</tspan>'
