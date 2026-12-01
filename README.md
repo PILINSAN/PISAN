@@ -24,7 +24,7 @@
 ## `$ elite_games`
 
 <p align="center">
-  <img src="assets/whoami-retro-gato.svg" width="960" alt="Ventana retro con gato pixelado e información del proyecto ELITE GAMES">
+  <img src="assets/elite-games-retro-v2.png" width="960" alt="Ventana retro con gato pixelado e información del proyecto ELITE GAMES">
 </p>
 
 <br>
