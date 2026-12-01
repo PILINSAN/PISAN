@@ -20,27 +20,25 @@
 
 </div>
 
-<br>
-
-<div align="center">
-  <img width="460" height="260" alt="Vista previa" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
-</div>
-
 ---
 
 <h2><code>$ mis_proyectos</code></h2>
 
 <div align="center">
 
-<table border="1" cellpadding="14" bgcolor="#000000" width="85%">
+<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
   <thead>
     <tr>
-      <th align="left"><code>PILINSAN:~$ vim lumina.yaml</code></th>
+      <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
+      <th width="58%" align="left"><code>PILINSAN:~$ vim lumina.yaml</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left" bgcolor="#000000">
+      <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
+        <img width="320" height="200" alt="Interfaz visual LUMINA" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
+      </td>
+      <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
         <code>proyecto:</code><br>
         <code>&nbsp;&nbsp;nombre: LUMINA (Storefront v1 - Colombia)</code><br>
         <code>&nbsp;&nbsp;flujo: Catálogo Shopify + pedidos contraentrega por WhatsApp</code><br>
@@ -53,7 +51,7 @@
   </tbody>
   <tfoot>
     <tr>
-      <td bgcolor="#000000"><code>NORMAL &nbsp; lumina.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
+      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; lumina.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
     </tr>
   </tfoot>
 </table>
@@ -64,15 +62,19 @@
 
 <div align="center">
 
-<table border="1" cellpadding="14" bgcolor="#000000" width="85%">
+<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
   <thead>
     <tr>
-      <th align="left"><code>PILINSAN:~$ vim elite-games.yaml</code></th>
+      <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
+      <th width="58%" align="left"><code>PILINSAN:~$ vim elite-games.yaml</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left" bgcolor="#000000">
+      <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
+        <img width="320" height="200" alt="Terminal visual ELITE GAMES" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
+      </td>
+      <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
         <code>proyecto:</code><br>
         <code>&nbsp;&nbsp;nombre: ELITE GAMES</code><br>
         <code>&nbsp;&nbsp;funcion: Gestor y catálogo web de videojuegos</code><br>
@@ -84,7 +86,7 @@
   </tbody>
   <tfoot>
     <tr>
-      <td bgcolor="#000000"><code>NORMAL &nbsp; elite-games.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
+      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; elite-games.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
     </tr>
   </tfoot>
 </table>
@@ -97,7 +99,7 @@
 
 <div align="center">
 
-<table border="1" cellpadding="14" bgcolor="#000000" width="85%">
+<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
   <thead>
     <tr>
       <th colspan="2" align="left"><code>PILINSAN:~$ cat tecnologias.yaml</code></th>
@@ -135,13 +137,13 @@
 <h2><code>$ git status --metricas</code></h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=PILINSAN&background=000000&ring=00E5FF&fire=FF4FD8&currStreakLabel=00E5FF&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=B44CFF&dates=9BA1A6&hide_border=true" width="85%" height="195" alt="Racha en GitHub"/>
+  <img src="https://streak-stats.demolab.com?user=PILINSAN&background=000000&ring=00E5FF&fire=FF4FD8&currStreakLabel=00E5FF&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=B44CFF&dates=9BA1A6&hide_border=true" width="100%" height="195" alt="Racha en GitHub"/>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PILINSAN&bg_color=000000&color=00e5ff&line=ff4fd8&point=b44cff&area=true&area_color=00e5ff&hide_border=true" width="85%" alt="Gráfica de actividad en GitHub"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PILINSAN&bg_color=000000&color=00e5ff&line=ff4fd8&point=b44cff&area=true&area_color=00e5ff&hide_border=true" width="100%" alt="Gráfica de actividad en GitHub"/>
 </div>
 
 ---
