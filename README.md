@@ -24,7 +24,7 @@
 ## `$ elite_games`
 
 <p align="center">
-  <img src="assets/elite-games-retro.gif" width="872" alt="Ventana retro animada con gato pixelado">
+  <img src="assets/elite-games-retro.gif" width="872" alt="Ventana retro animada con gato pixelado para ELITE GAMES">
 </p>
 
 <div align="center">
@@ -37,6 +37,29 @@
 | **Base de datos y media** | MySQL · Cloudinary |
 | **Entorno y repositorios** | `venv` · `PILINSAN/Elite-Games---Front---End` (colaboración con Miguel Segura) |
 | **Estado** | Activo · en desarrollo continuo |
+
+</div>
+
+<br>
+
+---
+
+## `$ lumina`
+
+<p align="center">
+  <img src="assets/lumina-retro.gif" width="872" alt="Ventana retro animada verde con pingüino para LUMINA">
+</p>
+
+<div align="center">
+
+| Campo | Detalle — **LUMINA** |
+| :--- | :--- |
+| **Función** | Tienda online (Storefront v1 - Colombia) con catálogo Shopify y pedidos contraentrega por WhatsApp |
+| **Stack** | TanStack Start · Nitro · React · TypeScript · Tailwind CSS |
+| **Integración** | Shopify Storefront API + flujo de pedidos contraentrega por WhatsApp |
+| **Despliegue** | Cloudflare Workers (`pilinsan-lumina-web-v1.lumina-colombia.workers.dev`) |
+| **Repositorio** | `PILINSAN/lumina-web-v1` |
+| **Estado** | Activo · desplegado en producción |
 
 </div>
 
@@ -60,7 +83,7 @@
       </td>
       <td width="50%" valign="top"><code>├─ frontend_y_web:</code><br><br>
         <img src="https://skillicons.dev/icons?i=react,js,ts,tailwind" alt="React, JavaScript, TypeScript y Tailwind CSS"><br>
-        <sub><code>React · Vite · JSX / JavaScript · TypeScript · Tailwind CSS</code></sub>
+        <sub><code>React · Vite · TanStack Start · Nitro · JSX / JS · TS · Tailwind CSS</code></sub>
       </td>
     </tr>
     <tr>
@@ -72,7 +95,7 @@
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>estado: activo&nbsp;&nbsp;·&nbsp;&nbsp;proyecto_destacado: ELITE GAMES</code></td>
+      <td colspan="2"><code>estado: activo&nbsp;&nbsp;·&nbsp;&nbsp;proyectos: ELITE GAMES · LUMINA</code></td>
     </tr>
   </tfoot>
 </table>
