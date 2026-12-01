@@ -65,7 +65,7 @@
 <table border="1" cellpadding="14" bgcolor="#000000" width="100%">
   <thead>
     <tr>
-      <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
+      <th width="42%" align="left"><code>&nbsp;</code></th>
       <th width="58%" align="left"><code>PILINSAN:~$ vim elite-games.yaml</code></th>
     </tr>
   </thead>
