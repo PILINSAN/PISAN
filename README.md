@@ -24,8 +24,21 @@
 ## `$ elite_games`
 
 <p align="center">
-  <img src="assets/elite-games-retro-v2.png" width="960" alt="Ventana retro con gato pixelado e información del proyecto ELITE GAMES">
+  <img src="assets/elite-games-retro.gif" width="872" alt="Ventana retro animada con gato pixelado">
 </p>
+
+<div align="center">
+
+| Campo | Detalle — **ELITE GAMES** |
+| :--- | :--- |
+| **Función** | Gestor y catálogo web de videojuegos, administración de juegos y módulo PQRS |
+| **Frontend** | React · Vite · JavaScript / JSX |
+| **Backend** | Python · FastAPI · SQLAlchemy · Uvicorn |
+| **Base de datos y media** | MySQL · Cloudinary |
+| **Entorno y repositorios** | `venv` · `PILINSAN/Elite-Games---Front---End` (colaboración con Miguel Segura) |
+| **Estado** | Activo · en desarrollo continuo |
+
+</div>
 
 <br>
 
