@@ -129,9 +129,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PILINSAN/PILINSAN/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PILINSAN/PILINSAN/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man comiendose mis contribuciones de GitHub" src="https://raw.githubusercontent.com/PILINSAN/PILINSAN/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PILINSAN/PISAN/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PILINSAN/PISAN/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man comiendose mis contribuciones de GitHub" src="https://raw.githubusercontent.com/PILINSAN/PISAN/output/pacman-contribution-graph-dark.svg">
 </picture>
 
 </div>
@@ -149,7 +149,7 @@
 <a href="https://www.linkedin.com/in/santiago-palacio-pertuz-256622232">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>&nbsp;&nbsp;
-<a href="mailto:palaciopertuz41@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=palaciopertuz41@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-c084fc?style=for-the-badge&logo=gmail&logoColor=000000" alt="Gmail">
 </a>
 
