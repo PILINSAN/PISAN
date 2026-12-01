@@ -1,49 +1,22 @@
 <div align="center">
 
 <a href="https://github.com/PILINSAN">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=00E5FF&amp;background=000000&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=54&amp;lines=Santiago+Pertuz+%E2%80%94+Estudiante%3BBogota%2C+Colombia+%7C+%40PILINSAN%3BDesarrollo+Web+%C2%B7+APIs+%C2%B7+E-Commerce%3BLUMINA+%28E-Commerce%29+%C2%B7+ELITE+GAMES+%28Catalogo%29" alt="Banner animado de Santiago Pertuz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
+    <img src="assets/banner-light.v9.svg" width="960" alt="Banner de perfil de Santiago Palacio">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://github.com/PILINSAN">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=2600&amp;pause=900&amp;color=00E5FF&amp;background=000000&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=56&amp;lines=Santiago+Palacio+%E2%80%94+Desarrollador+de+Software%3BDesarrollo+Web+Full-Stack+%26+APIs%3BLUMINA+%28E-Commerce%29+%E2%80%A2+ELITE+GAMES+%28Cat%C3%A1logo+de+Juegos%29%3BColombia+%7C+%40PILINSAN" alt="Banner animado de Santiago Palacio">
 </a>
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=PILINSAN&style=flat&color=00e5ff&label=visitas+al+perfil" alt="visitas al perfil">
-
-</div>
-
----
-
-<h2><code>$ perfil</code></h2>
-
-<div align="center">
-
-<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
-  <thead>
-    <tr>
-      <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
-      <th width="58%" align="left"><code>PILINSAN:~$ vim perfil.yaml</code></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
-        <img width="320" height="200" alt="Terminal visual" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
-      </td>
-      <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
-        <code>perfil:</code><br>
-        <code>&nbsp;&nbsp;nombre: Santiago Pertuz</code><br>
-        <code>&nbsp;&nbsp;rol: Estudiante</code><br>
-        <code>&nbsp;&nbsp;ubicacion: Bogota Colombia</code><br>
-        <code>&nbsp;&nbsp;focus: Desarrollo Web · APIs · E-Commerce</code><br>
-        <code>&nbsp;&nbsp;usuario: PILINSAN</code>
-      </td>
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; perfil.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
-    </tr>
-  </tfoot>
-</table>
 
 </div>
 
@@ -172,5 +145,5 @@
 <br>
 
 <div align="center">
-<sub>Santiago Pertuz · @PILINSAN · Bogota Colombia</sub>
+<sub>Santiago Palacio Pertuz · @PILINSAN · Colombia</sub>
 </div>
