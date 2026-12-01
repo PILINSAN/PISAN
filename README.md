@@ -4,14 +4,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
-    <img src="assets/banner-light.v9.svg" width="960" alt="Banner de perfil de Santiago Palacio">
+    <img src="assets/banner-dark.v9.svg" width="960" alt="Banner animado de Santiago Pertuz">
   </picture>
 </a>
 
 <br>
 
 <a href="https://github.com/PILINSAN">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=2600&amp;pause=900&amp;color=00E5FF&amp;background=000000&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=56&amp;lines=Santiago+Palacio+%E2%80%94+Desarrollador+de+Software%3BDesarrollo+Web+Full-Stack+%26+APIs%3BLUMINA+%28E-Commerce%29+%E2%80%A2+ELITE+GAMES+%28Cat%C3%A1logo+de+Juegos%29%3BColombia+%7C+%40PILINSAN" alt="Banner animado de Santiago Palacio">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=00E5FF&amp;background=000000&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=54&amp;lines=Santiago+Pertuz+%E2%80%94+Estudiante;Bogota%2C+Colombia+%7C+%40PILINSAN;Desarrollo+Web+%C2%B7+APIs+%C2%B7+E-Commerce;LUMINA+%28E-Commerce%29+%C2%B7+ELITE+GAMES+%28Catalogo%29" alt="Banner animado de Santiago Pertuz">
 </a>
 
 <br>
@@ -145,5 +145,5 @@
 <br>
 
 <div align="center">
-<sub>Santiago Palacio Pertuz · @PILINSAN · Colombia</sub>
+<sub>Santiago Pertuz · @PILINSAN · Bogota Colombia</sub>
 </div>
