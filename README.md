@@ -78,17 +78,17 @@
   <tbody>
     <tr>
       <td width="50%" valign="top"><code>├─ backend_y_apis:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs" alt="Python, FastAPI y Node.js"><br>
+        <img src="assets/float-backend.svg" alt="Python, FastAPI y Node.js"><br>
         <sub><code>Python · FastAPI · SQLAlchemy · Uvicorn</code></sub>
       </td>
       <td width="50%" valign="top"><code>├─ frontend_y_web:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=react,js,ts,tailwind" alt="React, JavaScript, TypeScript y Tailwind CSS"><br>
+        <img src="assets/float-frontend.svg" alt="React, JavaScript, TypeScript y Tailwind CSS"><br>
         <sub><code>React · Vite · TanStack Start · Nitro · JSX / JS · TS · Tailwind CSS</code></sub>
       </td>
     </tr>
     <tr>
       <td colspan="2" valign="top"><code>╰─ nube_y_herramientas:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=cloudflare,git,github,vscode" alt="Cloudflare, Git, GitHub y VS Code"><br>
+        <img src="assets/float-cloud.svg" alt="Cloudflare, Git, GitHub y VS Code"><br>
         <sub><code>MySQL · Cloudinary · Cloudflare Workers · Git · GitHub</code></sub>
       </td>
     </tr>
@@ -144,13 +144,13 @@
 <div align="center">
 
 <a href="https://github.com/PILINSAN">
-  <img src="https://img.shields.io/badge/GitHub-a855f7?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub">
+  <img src="assets/float-github.svg" alt="GitHub">
 </a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/santiago-palacio-pertuz-256622232">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="assets/float-linkedin.svg" alt="LinkedIn">
 </a>&nbsp;&nbsp;
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=palaciopertuz41@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-c084fc?style=for-the-badge&logo=gmail&logoColor=000000" alt="Gmail">
+  <img src="assets/float-gmail.svg" alt="Gmail">
 </a>
 
 </div>
