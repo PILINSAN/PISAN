@@ -30,7 +30,7 @@
   <thead>
     <tr>
       <th width="42%" align="left"><code>VISTA.PREVIA</code></th>
-      <th width="58%" align="left"><code>PILINSAN:~$ vim lumina.yaml</code></th>
+      <th width="58%" align="left"><code>PILINSAN:~$ vim proyectos.yaml</code></th>
     </tr>
   </thead>
   <tbody>
@@ -39,7 +39,7 @@
         <img width="320" height="200" alt="Interfaz visual LUMINA" src="https://github.com/user-attachments/assets/e25fbc2a-dcb7-40e3-bc0a-b6e4ab5ec3ca" />
       </td>
       <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
-        <code>proyecto:</code><br>
+        <code>proyecto_1:</code><br>
         <code>&nbsp;&nbsp;nombre: LUMINA (Storefront v1 - Colombia)</code><br>
         <code>&nbsp;&nbsp;flujo: Catálogo Shopify + pedidos contraentrega por WhatsApp</code><br>
         <code>&nbsp;&nbsp;stack: TanStack Start · Nitro · React · TypeScript · Tailwind</code><br>
@@ -48,34 +48,12 @@
         <code>&nbsp;&nbsp;repositorio: <a href="https://github.com/PILINSAN/lumina-web-v1">github.com/PILINSAN/lumina-web-v1</a></code>
       </td>
     </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; lumina.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
-    </tr>
-  </tfoot>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<table border="1" cellpadding="14" bgcolor="#000000" width="100%">
-  <thead>
-    <tr>
-      <th width="42%" align="left"><code>&nbsp;</code></th>
-      <th width="58%" align="left"><code>PILINSAN:~$ vim elite-games.yaml</code></th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td width="42%" height="230" valign="middle" align="center" bgcolor="#000000">
         <img width="320" height="200" alt="Terminal visual ELITE GAMES" src="https://github.com/user-attachments/assets/96793627-7b8d-4f93-94c2-e64bf9e9a71a" />
       </td>
       <td width="58%" height="230" valign="top" align="left" bgcolor="#000000">
-        <code>proyecto:</code><br>
+        <code>proyecto_2:</code><br>
         <code>&nbsp;&nbsp;nombre: ELITE GAMES</code><br>
         <code>&nbsp;&nbsp;funcion: Gestor y catálogo web de videojuegos</code><br>
         <code>&nbsp;&nbsp;stack: Python · JSX / JavaScript · React</code><br>
@@ -86,7 +64,7 @@
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; elite-games.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
+      <td colspan="2" bgcolor="#000000"><code>NORMAL &nbsp; proyectos.yaml &nbsp;&nbsp;·&nbsp;&nbsp; modo: oscuro &nbsp;&nbsp;·&nbsp;&nbsp; estado: activo</code></td>
     </tr>
   </tfoot>
 </table>
